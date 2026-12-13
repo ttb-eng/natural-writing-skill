@@ -1,4 +1,4 @@
-去 AI 味｜四层自然写作
+# 去 AI 味｜四层自然写作
 不止是把“首先”换成“第一”。让 AI 理解你在给谁写、依据什么写，再审核和润色，把稿子改成你愿意发出去的话。
 
 ## 功能：四层写作流程
@@ -16,6 +16,8 @@
 示例：旧衣回收稿连续用了四次“可以”，实测润色后只留下一个，仍保留操作入口与投放提醒。小样本测试不能证明在所有模型上都有提升。本技能不保证绕过 AI 检测，也不伪造作者经历。
 
 ## 实测对照与安装
+
+![旧衣回收原稿与润色实测](media/before-after-zh.png)
 
 
 
@@ -42,7 +44,7 @@
 
 ---
 
-Natural Writing | Four-Layer Chinese AI Draft Editor
+## Natural Writing | Four-Layer Chinese AI Draft Editor
 Make Chinese AI drafts sound like something you would actually send, without changing what you mean.
 
 What it does: four layers
